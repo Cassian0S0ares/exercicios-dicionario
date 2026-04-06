@@ -14,7 +14,6 @@ def olha(dicionario):
     print(f"O id do maior numero {id_maior} e o maior numero foi {maior}")
 
 id = 0
-
 while True:
     numero = input("Digite um número: ")
 
